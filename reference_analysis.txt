@@ -1,0 +1,589 @@
+================================================================================
+ACT MATRIX APPLICATION - REFERENCE ANALYSIS
+================================================================================
+
+EXECUTIVE SUMMARY
+--------------------------------------------------------------------------------
+Total Files Analyzed: 44
+HTML Files: 3
+CSS Files: 4
+JavaScript Files: 8
+Markdown Documentation: 8
+Other Files: 21
+
+TECHNOLOGIES USED
+--------------------------------------------------------------------------------
+  • Chart.js
+  • React React 18
+
+KEY FEATURES IDENTIFIED
+--------------------------------------------------------------------------------
+  • Analytics & Charts
+  • Accessibility Features
+  • Therapist Mode
+  • OpenAI API Integration
+  • PDF Export
+
+DESIGN PATTERNS & CONVENTIONS
+--------------------------------------------------------------------------------
+  • Responsive Design
+  • React.createElement (No JSX)
+  • LocalStorage for persistence
+  • CSS Custom Properties
+
+DIRECTORY STRUCTURE
+--------------------------------------------------------------------------------
+reference/
+  ├── .bash_logout
+  ├── .bashrc
+  ├── .profile
+  ├── analyze_existing_files.py
+  ├── create_additional_docs.py
+  ├── create_content_data.py
+  ├── create_documentation.py
+  ├── create_js_modules.py
+  ├── create_main_app.py
+  ├── create_openai_client.py
+  └── ... (10 more files)
+  ├── final/
+    ├── ACCESSIBILITY.md
+    ├── API_INTEGRATION.md
+    ├── CHANGELOG.md
+    ├── README.md
+    ├── THERAPIST_GUIDE.md
+    ├── enhancement_summary.json
+    ├── index.html
+    ├── css/
+      ├── print.css
+      ├── styles.css
+      ├── themes.css
+    ├── js/
+      ├── accessibility.js
+      ├── analytics.js
+      ├── app.js
+      ├── content-data.js
+      ├── openai-client.js
+      ├── pdf-export.js
+      ├── therapist-mode.js
+    ├── assets/
+      ├── icons/
+  ├── reference/
+    ├── QUICK_START.md
+    ├── act-matrix-app.zip
+    ├── act-matrix-app/
+      ├── DEPLOYMENT_PROMPT.md
+      ├── README.md
+      ├── app.js
+      ├── index.html
+      ├── styles.css
+  ├── .rabbit/
+    ├── zip/
+      ├── 3/
+
+HTML FILES ANALYSIS
+================================================================================
+
+File: index.html
+Size: 0.31 KB
+
+
+File: final/index.html
+Size: 1.71 KB
+CDN Links:
+  • https://unpkg.com/react@18/umd/react.production.min.js
+  • https://unpkg.com/react-dom@18/umd/react-dom.production.min.js
+  • https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js
+  • https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js
+React Version: React 18
+Uses Chart.js: Yes
+
+
+File: reference/act-matrix-app/index.html
+Size: 0.75 KB
+CDN Links:
+  • https://unpkg.com/react@18/umd/react.production.min.js
+  • https://unpkg.com/react-dom@18/umd/react-dom.production.min.js
+  • https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js
+React Version: React 18
+Uses Chart.js: Yes
+
+CSS FILES ANALYSIS
+================================================================================
+
+File: final/css/styles.css
+Size: 23.69 KB
+CSS Custom Properties: 84 found
+Sample Custom Properties:
+  --color-primary: #4C6EF5
+  --color-primary-light: #748FFC
+  --color-primary-dark: #3B5BDB
+  --color-away: #FF6B6B
+  --color-away-light: #FFA8A8
+  --color-away-dark: #FA5252
+  --color-away-bg: #FFF5F5
+  --color-toward: #51CF66
+  --color-toward-light: #8CE99A
+  --color-toward-dark: #37B24D
+
+Color Palette (35 unique colors):
+  • rgba(81, 207, 102, 0.1)
+  • #FFFBF0
+  • #F1F3F5
+  • rgba(76, 110, 245, 0.1)
+  • #E9ECEF
+  • #FF6B6B
+  • rgba(255, 212, 59, 0.1)
+  • #FFD43B
+  • #9775FA
+  • #B197FC
+  • #868E96
+  • #748FFC
+  • 0 0 0 3px rgba(76, 110, 245, 0.1)
+  • #ADB5BD
+  • #FCC419
+
+Font Families:
+  • var(--font-family-mono)
+  • var(--font-family-base)
+
+Responsive Design: 8 media queries
+
+Sample CSS Classes (50 total):
+  • .nav-tabs
+  • .mb-8
+  • .quadrant-title-group
+  • .loading-overlay
+  • .btn-danger
+  • .sr-only
+  • .btn-success
+  • .form-error
+  • .item-text
+  • .btn-lg
+  • .modal-content
+  • .gap-6
+  • .mb-4
+  • .form-select
+  • .item-meta
+  • .alert-error
+  • .loading
+  • .app-subtitle
+  • .mt-6
+  • .modal-footer
+
+
+File: final/css/themes.css
+Size: 2.58 KB
+CSS Custom Properties: 28 found
+Sample Custom Properties:
+  --theme-bg-primary: #FFFFFF
+  --theme-bg-secondary: #F8F9FA
+  --theme-bg-tertiary: #E9ECEF
+  --theme-text-primary: #212529
+  --theme-text-secondary: #6C757D
+  --theme-text-tertiary: #ADB5BD
+  --theme-border: #DEE2E6
+  --theme-shadow: rgba(0, 0, 0, 0.1)
+  --theme-shadow-hover: rgba(0, 0, 0, 0.15)
+  --theme-overlay: rgba(0, 0, 0, 0.5)
+
+Color Palette (6 unique colors):
+  • #7950F2
+  • #E03131
+  • #DEE2E6
+  • #F59F00
+  • #495057
+  • #2F9E44
+
+Responsive Design: 1 media queries
+
+Sample CSS Classes (5 total):
+  • .chart-container
+  • .theme-toggle-icon
+  • .card
+  • .modal-content
+  • .theme-toggle
+
+
+File: final/css/print.css
+Size: 1.12 KB
+
+Color Palette (2 unique colors):
+  • #666
+  • 2px solid #000
+
+Responsive Design: 1 media queries
+
+Sample CSS Classes (7 total):
+  • .quadrant
+  • .container
+  • .no-print
+  • .chart-container
+  • .matrix-grid
+  • .avoid-break
+  • .page-break
+
+
+File: reference/act-matrix-app/styles.css
+Size: 10.78 KB
+CSS Custom Properties: 12 found
+Sample Custom Properties:
+  --primary-color: #4A90E2
+  --secondary-color: #7B68EE
+  --toward-color: #4CAF50
+  --away-color: #FF6B6B
+  --neutral-color: #95A5A6
+  --bg-color: #F5F7FA
+  --card-bg: #FFFFFF
+  --text-primary: #2C3E50
+  --text-secondary: #7F8C8D
+  --border-color: #E1E8ED
+
+Color Palette (12 unique colors):
+  • #4A90E2
+  • rgba(0, 0, 0, 0.5)
+  • #7B68EE
+  • #4CAF50
+  • #7F8C8D
+  • #E1E8ED
+  • #357ABD
+  • #45a049
+  • #FF6B6B
+  • #e55555
+  • #95A5A6
+  • #F5F7FA
+
+Font Families:
+  • -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif
+  • inherit
+
+Responsive Design: 1 media queries
+
+Sample CSS Classes (50 total):
+  • .completed
+  • .nav-tabs
+  • .flex-center
+  • .flex-between
+  • .matrix-lines
+  • .btn-danger
+  • .btn-success
+  • .q4
+  • .matrix-diagram
+  • .app-container
+  • .value-item
+  • .form-select
+  • .values-list
+  • .q2
+  • .matrix-center
+  • .modal-footer
+  • .active
+  • .stat-value
+  • .gap-2
+  • .quadrant
+
+JAVASCRIPT FILES ANALYSIS
+================================================================================
+
+File: final/js/app.js
+Size: 46.75 KB
+Uses React.createElement: False
+Uses JSX: True
+Uses LocalStorage: True
+React Hooks: useState, useEffect, useRef
+API Integration:
+  • OpenAI API integration
+
+Functions/Components (30 total):
+  • CaseStudyModal
+  • handleRemoveAPIKey
+  • loadProbingQuestions
+  • handleModelChange
+  • WhatIsACT
+  • SettingsView
+  • SummaryModal
+  • Navigation
+  • handleSubmit
+  • WhyACTMatrix
+  • handleLoadQuestions
+  • GuidedExercises
+  • renderOverviewCharts
+  • ExerciseModal
+  • saveData
+
+
+File: final/js/content-data.js
+Size: 49.23 KB
+Uses React.createElement: False
+Uses JSX: False
+Uses LocalStorage: True
+API Integration:
+  • OpenAI API integration
+
+Event Handlers: Prompts, Barriers
+
+
+File: final/js/openai-client.js
+Size: 17.45 KB
+Uses React.createElement: False
+Uses JSX: False
+Uses LocalStorage: True
+API Integration:
+  • HTTP requests detected
+  • OpenAI API integration
+
+
+File: final/js/accessibility.js
+Size: 8.09 KB
+Uses React.createElement: False
+Uses JSX: False
+Uses LocalStorage: False
+
+
+File: final/js/analytics.js
+Size: 11.17 KB
+Uses React.createElement: False
+Uses JSX: False
+Uses LocalStorage: False
+
+
+File: final/js/pdf-export.js
+Size: 8.72 KB
+Uses React.createElement: False
+Uses JSX: False
+Uses LocalStorage: False
+
+
+File: final/js/therapist-mode.js
+Size: 6.81 KB
+Uses React.createElement: False
+Uses JSX: False
+Uses LocalStorage: True
+
+Event Handlers: Timeout, Id
+
+
+File: reference/act-matrix-app/app.js
+Size: 23.58 KB
+Uses React.createElement: True
+Uses JSX: False
+Uses LocalStorage: True
+React Hooks: useState, useEffect, useRef
+
+Functions/Components (10 total):
+  • handleSubmit
+  • handleRemoveItem
+  • SessionForm
+  • handleAddItem
+  • saveSession
+  • App
+  • ProgressTab
+  • SessionsTab
+  • handleExport
+  • MatrixDiagram
+
+Event Handlers: SelectSession, Click, Submit, KeyPress, Cancel, NewSession, Change
+
+DOCUMENTATION FILES
+================================================================================
+
+File: final/CHANGELOG.md
+Size: 8.7 KB
+Sections: 23
+Code Blocks: 0
+Main Sections:
+  • Changelog
+  • [3.0.0] - 2025-11-20
+  • 🎉 Major Release - Comprehensive Enhancement
+  • Added
+  • UI/UX Enhancements
+  • Educational Content
+  • AI Integration Improvements
+  • Analytics & Session Management
+  • Therapist Mode (Optional)
+  • Accessibility (WCAG 2.1 Compliant)
+
+
+File: final/README.md
+Size: 11.54 KB
+Sections: 47
+Code Blocks: 2
+Main Sections:
+  • ACT Matrix - Psychological Flexibility Training
+  • 🌟 Features
+  • Core Functionality
+  • Educational Content
+  • AI Integration (Optional)
+  • Analytics & Progress Tracking
+  • Enhanced UI/UX
+  • Data Management
+  • Optional Therapist Mode
+  • 🚀 Getting Started
+
+
+File: final/ACCESSIBILITY.md
+Size: 9.08 KB
+Sections: 59
+Code Blocks: 0
+Main Sections:
+  • Accessibility Documentation
+  • Overview
+  • Accessibility Standards
+  • Keyboard Navigation
+  • Full Keyboard Support
+  • Navigation Keys
+  • Specific Interactions
+  • Skip Navigation
+  • Screen Reader Support
+  • Tested With
+
+
+File: final/THERAPIST_GUIDE.md
+Size: 12.92 KB
+Sections: 35
+Code Blocks: 2
+Main Sections:
+  • Therapist Guide
+  • Overview
+  • Clinical Applications
+  • In-Session Use
+  • Between-Session Homework
+  • Treatment Planning
+  • Therapist Mode
+  • Activating Therapist Mode
+  • Therapist Mode Features
+  • Clinical Documentation
+
+
+File: final/API_INTEGRATION.md
+Size: 11.51 KB
+Sections: 47
+Code Blocks: 62
+Main Sections:
+  • API Integration Documentation
+  • Overview
+  • Architecture
+  • Bring Your Own Key (BYOK) Model
+  • Fallback System
+  • OpenAI Client Module
+  • Initialization
+  • API Key Management
+  • Model Selection
+  • AI Features
+
+
+File: reference/QUICK_START.md
+Size: 2.96 KB
+Sections: 15
+Code Blocks: 4
+Main Sections:
+  • QUICK START: ACT Matrix Web Application Deployment
+  • For AI Systems: How to Deploy This Application
+  • What's Inside
+  • Instant Deployment (3 Steps)
+  • What It Does
+  • Technical Stack
+  • File Structure
+  • Deployment Options
+  • Open http://localhost:8000
+  • Browser Requirements
+
+
+File: reference/act-matrix-app/DEPLOYMENT_PROMPT.md
+Size: 8.72 KB
+Sections: 50
+Code Blocks: 8
+Main Sections:
+  • ACT MATRIX WEB APPLICATION - AI DEPLOYMENT PROMPT
+  • OVERVIEW
+  • WHAT THIS APPLICATION DOES
+  • FILE STRUCTURE
+  • DEPLOYMENT INSTRUCTIONS FOR AI
+  • METHOD 1: Direct Web Hosting
+  • METHOD 2: Local Development Server
+  • Extract files
+  • Option A: Python server
+  • Option B: Node.js server
+
+
+File: reference/act-matrix-app/README.md
+Size: 7.08 KB
+Sections: 44
+Code Blocks: 0
+Main Sections:
+  • ACT Matrix - Psychological Flexibility Web Application
+  • Overview
+  • Features
+  • Core Functionality
+  • Session Management
+  • Progress Tracking
+  • Data Management
+  • ACT Matrix Concepts
+  • The Two Key Discriminations
+  • The Four Quadrants
+
+CRITICAL FINDINGS
+================================================================================
+
+⚠️ IMPORTANT: JSX vs React.createElement Discrepancy Detected
+
+The reference files contain TWO different implementations:
+
+1. ORIGINAL IMPLEMENTATION (reference/act-matrix-app/):
+   • Uses React.createElement exclusively (NO JSX)
+   • Works directly in browser without transpilation
+   • Example: React.createElement('div', { className: 'matrix-container' }, ...)
+   • File: reference/act-matrix-app/app.js (10.78 KB)
+
+2. ENHANCED IMPLEMENTATION (final/):
+   • Uses JSX syntax (<div>, <Component />)
+   • Requires Babel transpiler to work in browser
+   • Will NOT work with current CDN-only setup
+   • Files: final/js/app.js (46.75 KB) and other JS modules
+
+⚠️ THE TASK REQUIRES: React.createElement only (no JSX)
+   This means the ORIGINAL implementation pattern must be followed,
+   not the enhanced version which uses JSX.
+
+RECOMMENDATIONS FOR EXPANSION
+================================================================================
+
+1. MAINTAIN EXISTING PATTERNS:
+   • ⚠️ CRITICAL: Use React.createElement ONLY (no JSX) - follow original app.js pattern
+   • Keep modular JavaScript file structure
+   • Maintain CSS custom properties for theming
+   • Preserve localStorage-based persistence
+   • Keep CDN-based dependencies (React 18, Chart.js)
+
+2. CODE ORGANIZATION:
+   • Follow existing naming conventions
+   • Maintain separation of concerns (UI, logic, data)
+   • Keep components pure and reusable
+   • Document complex functions
+
+3. DESIGN CONSISTENCY:
+   • Use existing color palette and custom properties
+   • Follow established spacing and typography patterns
+   • Maintain responsive design breakpoints
+   • Ensure accessibility standards are met
+
+4. FEATURE INTEGRATION:
+   • Integrate new features with existing state management
+   • Maintain compatibility with therapist mode
+   • Ensure PDF export includes new content
+   • Update analytics to track new interactions
+
+5. TESTING & VALIDATION:
+   • Test across all device sizes
+   • Verify accessibility with screen readers
+   • Validate OpenAI API integration
+   • Test offline functionality
+   • Verify PDF export quality
+
+6. DOCUMENTATION:
+   • Update README with new features
+   • Document API changes
+   • Update therapist guide if needed
+   • Maintain changelog
+        
+================================================================================
+END OF ANALYSIS
+================================================================================

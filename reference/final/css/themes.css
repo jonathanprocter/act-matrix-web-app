@@ -1,0 +1,111 @@
+/* themes.css - Dark Mode and Theme Support */
+
+/* Light Theme (Default) */
+:root {
+  --theme-bg-primary: #FFFFFF;
+  --theme-bg-secondary: #F8F9FA;
+  --theme-bg-tertiary: #E9ECEF;
+  --theme-text-primary: #212529;
+  --theme-text-secondary: #6C757D;
+  --theme-text-tertiary: #ADB5BD;
+  --theme-border: #DEE2E6;
+  --theme-shadow: rgba(0, 0, 0, 0.1);
+  --theme-shadow-hover: rgba(0, 0, 0, 0.15);
+  --theme-overlay: rgba(0, 0, 0, 0.5);
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+  --theme-bg-primary: #1A1D23;
+  --theme-bg-secondary: #25282E;
+  --theme-bg-tertiary: #2F3339;
+  --theme-text-primary: #E9ECEF;
+  --theme-text-secondary: #ADB5BD;
+  --theme-text-tertiary: #6C757D;
+  --theme-border: #495057;
+  --theme-shadow: rgba(0, 0, 0, 0.3);
+  --theme-shadow-hover: rgba(0, 0, 0, 0.4);
+  --theme-overlay: rgba(0, 0, 0, 0.7);
+  
+  /* Adjust quadrant colors for dark mode */
+  --color-away: #E03131;
+  --color-toward: #2F9E44;
+  --color-inner: #7950F2;
+  --color-values: #F59F00;
+}
+
+/* Theme transition */
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark mode adjustments for specific elements */
+[data-theme="dark"] .card {
+  background-color: var(--theme-bg-secondary);
+  border-color: var(--theme-border);
+}
+
+[data-theme="dark"] input,
+[data-theme="dark"] textarea,
+[data-theme="dark"] select {
+  background-color: var(--theme-bg-tertiary);
+  border-color: var(--theme-border);
+  color: var(--theme-text-primary);
+}
+
+[data-theme="dark"] input::placeholder,
+[data-theme="dark"] textarea::placeholder {
+  color: var(--theme-text-tertiary);
+}
+
+[data-theme="dark"] .modal-content {
+  background-color: var(--theme-bg-secondary);
+  color: var(--theme-text-primary);
+}
+
+[data-theme="dark"] .chart-container {
+  background-color: var(--theme-bg-secondary);
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1000;
+  background: var(--theme-bg-secondary);
+  border: 2px solid var(--theme-border);
+  border-radius: var(--radius-full);
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px var(--theme-shadow);
+}
+
+.theme-toggle:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px var(--theme-shadow-hover);
+}
+
+.theme-toggle:focus {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.theme-toggle-icon {
+  font-size: 1.5rem;
+}
+
+/* Print styles override */
+@media print {
+  [data-theme="dark"] {
+    --theme-bg-primary: #FFFFFF;
+    --theme-bg-secondary: #F8F9FA;
+    --theme-text-primary: #212529;
+    --theme-text-secondary: #6C757D;
+  }
+}

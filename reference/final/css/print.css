@@ -1,0 +1,79 @@
+/* print.css - Print and PDF Export Styles */
+
+@media print {
+  /* Hide non-essential elements */
+  .theme-toggle,
+  .nav-tabs,
+  .button-group,
+  .modal-overlay,
+  .tooltip,
+  .no-print {
+    display: none !important;
+  }
+  
+  /* Reset colors for print */
+  body {
+    background: white;
+    color: black;
+  }
+  
+  /* Page breaks */
+  .page-break {
+    page-break-after: always;
+  }
+  
+  .avoid-break {
+    page-break-inside: avoid;
+  }
+  
+  /* Optimize layout for print */
+  .container {
+    max-width: 100%;
+    padding: 0;
+  }
+  
+  .matrix-grid {
+    page-break-inside: avoid;
+  }
+  
+  .quadrant {
+    border: 2px solid #000;
+    page-break-inside: avoid;
+  }
+  
+  /* Chart sizing for print */
+  .chart-container {
+    max-height: 400px;
+    page-break-inside: avoid;
+  }
+  
+  /* Typography adjustments */
+  h1 {
+    font-size: 24pt;
+  }
+  
+  h2 {
+    font-size: 20pt;
+  }
+  
+  h3 {
+    font-size: 16pt;
+  }
+  
+  p, li {
+    font-size: 12pt;
+    line-height: 1.5;
+  }
+  
+  /* Links */
+  a[href]:after {
+    content: " (" attr(href) ")";
+    font-size: 10pt;
+    color: #666;
+  }
+  
+  /* Ensure proper margins */
+  @page {
+    margin: 2cm;
+  }
+}
