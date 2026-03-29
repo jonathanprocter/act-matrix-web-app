@@ -1,0 +1,8 @@
+.DS_Store
+.cache/
+.npm/
+.pki/
+.rabbit/
+.bashrc
+.bash_logout
+.profile
